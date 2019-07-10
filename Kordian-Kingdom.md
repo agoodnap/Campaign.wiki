@@ -1,5 +1,5 @@
 # The Kordian Kingdom, Kordia
-The Kordian Kingdom in the land of Kordia is currently ruled by King Tarron, second of his name, who resides within the capital, the city of Coran. He has been ruling ever since his father passed away, shortly before the end of the war with the Elven Dynasty 32 years ago. Under his rule a peace treaty was established. Although tensions are still high, the two countries have coexisted with limited conflict so far.
+The Kordian Kingdom in the land of Kordia is currently ruled by King Tarron, second of his name, who resides within the capital, the city of Coran. He has been ruling ever since his father passed away, shortly before the end of the [war](https://github.com/ch4racter/Campaign/wiki/The-War) with the Elven Dynasty 32 years ago. Under his rule a peace treaty was established. Although tensions are still high, the two countries have coexisted with limited conflict so far.
 
 The Kingdom stretches from the many trading-towns making up the heartful bay in the northwest all the way east to the spiritual sanctum of Laenshire. Southward it covers the Ravine-City Karrash, also called “Kingdom’s Gate to the Desert” until the river called “Great Canal” that acts as a natural border.
 
