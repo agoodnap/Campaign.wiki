@@ -1,0 +1,2 @@
+# The War
+The [Kordian Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom) was flourishing under its then-king Sebian Kord. But with the growth came the desire to expand. The [Elven Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty) to the north changed from a trading partner to a target for assimilation. The Kordians
