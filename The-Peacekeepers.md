@@ -1,1 +1,2 @@
-Peacekeeperstuff goes here
+# The Peacekeepers
+The Peacekeepers are a guild of adventurers and mercenaries that take on tasks for the population in exchange for money. Their headquarters is located in the [Kingdom's](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom) capital, the city of [Coran](https://github.com/ch4racter/Campaign/wiki/Kordian-Cities#Coran). There, the main administration of the Peacekeepers operates and manages their various other bases in every major city.
