@@ -5,6 +5,7 @@ Who knows if I'll keep this going, but I'll try to for now.
 
 ### Most Important History Stuff
 You should know about the two kingdoms and what happened in the war, since (for the beginning at least) you'll be travelling around in areas impacted by the war.
+* [Acrea](https://github.com/ch4racter/Campaign/wiki/Acrea)
 * [Kordian Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom)
 * [Elven Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty)
 * [The War](https://github.com/ch4racter/Campaign/wiki/The-War)
