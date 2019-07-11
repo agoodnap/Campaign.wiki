@@ -11,7 +11,7 @@ Every base has a general, usually a high-ranking peace keeper that decided to ta
 The main Peacekeeper base in [Coran](https://github.com/ch4racter/Campaign/wiki/Kordian-Cities#Coran) is governed by a council of generals, overseen by the [Peacemaster](#Peacemaster), the highest ranking position of the Peacekeepers.
 
 ### The Peacemaster <a name="Peacemaster"></a>
-The Peacemaster is the head of all Peacekeepers. Together with the generals of the capital he is the main decision maker and has last say on anything regarding the Peacekeepers. The current Peacemaster is [Bardwick Dwendar](https://github.com/ch4racter/Campaign/wiki/Important-Figures#Bardrick-Dwendar), a 50-something human who has held the position
+The Peacemaster is the head of all Peacekeepers. Together with the generals of the capital he is the main decision maker and has last say on anything regarding the Peacekeepers. The current Peacemaster is [Bardwick Dwendar](https://github.com/ch4racter/Campaign/wiki/Important-Figures#Bardrick-Dwendar).
 
 ### Joining the Peacekeepers
 The turnover rate for peacekeepers is quite high, as many young adventurers take on contracts much above their skill level and do not return. The Peacekeepers accept anyone who is willing to serve and can prove themselves worthy by completing an exam-contract. This contract is changed every few months and serves to see if the applicants have the basic skills to deal with at least the lowest-level contracts.
