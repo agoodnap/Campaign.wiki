@@ -2,7 +2,7 @@
 * [Coran](#Coran) - The capital city. Home of the King and main operating base of the Peacekeepers.
 * [Arca](#Arca) - The lake-city, home to various competing schools of magic and to the second largest library in the Kingdom.
 * [Laenshire](#Laenshire) - The south-eastern border. A spiritual city filled with wisdom and various monk-temples.
-* [Karrash](#Karrash) - 'The gate to the desert'. A city rich with skilled mechanics and inventors, built into a gigantic ravine splitting the Tabakta Mountainrange[Tabakta Mountainrange](https://github.com/ch4racter/Campaign/wiki/Tabakta-Mountains).
+* [Karrash](#Karrash) - 'The gate to the desert'. A city rich with skilled mechanics and inventors, built into a gigantic ravine splitting the [Tabakta Mountainrange](https://github.com/ch4racter/Campaign/wiki/Tabakta-Mountains).
 * [Heartful Bay](#Heartful-Bay) - A collection of towns and cities that make up the north-western bay, built in and around the delta of the [Barnec Stream](https://github.com/ch4racter/Campaign/wiki/Rivers#Barnec-Stream)
 
 ## Coran <a name="Coran"></a>
