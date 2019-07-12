@@ -21,6 +21,10 @@ As an action, you can
 **Bonus Action**
 Some things that you can do or spells that you can cast can be performed as a **Bonus Action**, meaning you may perform those bonus actions in addition to your action during your turn.
 
+***
+**Special cases**
+Some actions allow you to spend an **attack** to perform them, instead of an action. In lower levels this doesn't make a difference, since you can only attack once, but some classes can attack multiple times during their turn in higher levels, meaning you can spend one of your attacks to perform these special actions, and still use your other attack(s). An example of such special cases is **grappling**.
+
 ### Flanking
 Basically, the way to think about flanking is this: If you draw a line between the two allied characters, and the line crosses an enemy's portrait, that enemy is considered flanked, and the character that is considered **'behind'** (meaning the opposite side from where the enemy is facing) him has **advantage on attack rolls** made against the enemy. In the example below we would have the orc facing the right character, meaning the left character has advantage on attacks against the orc, if they are positioned correctly.
 
