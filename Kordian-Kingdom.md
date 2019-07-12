@@ -23,6 +23,6 @@ These are unheard of by most, other than those who have studied the planes of ex
 
 **Genasi**, due to their different physiology are either mocked and/or hated by the uninformed or admired by those that are amazed by the Genasi’s special abilities.
 ## Religion
-The accepted [religion](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom/Gods) of the Kordian Kingdom is the religion of the Lawmaker. Most of the temples in the bigger cities worship him. Other accepted gods are the Artisan & the Raven Queen, who are less represented, but still have their followers.
+The accepted [religion](https://github.com/ch4racter/Campaign/wiki/Gods) of the Kordian Kingdom is the religion of the Lawmaker. Most of the temples in the bigger cities worship him. Other accepted gods are the Artisan & the Raven Queen, who are less represented, but still have their followers.
 
 Followers of any other religion are branded as heretics and will be punished depending on the extent of their worship.
