@@ -39,5 +39,3 @@ The Platinum Dragon is the dragon-god of good and justice. The metallic dragons 
 The Stormlord is a giant who ascended to godhood through glorious battles, he is worshipped heavily by the [northmen](https://github.com/ch4racter/Campaign/wiki/The-North). It is said that he stood alone for centuries and defended the north against threats of all kind, using weapons made purely of lightning and thunder. His followers do not pray in churches for his blessing, but believe in the glory of honorable battles. Their battlecries echo throughout the fray as they face death, time and time again, to honor their lord.
 
 **Symbol:** Two crossing streaks of lightning
-
-**Symbol:** The head of a dragon
