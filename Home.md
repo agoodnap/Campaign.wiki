@@ -8,7 +8,7 @@ You should know about the two kingdoms and what happened in the war, since (for 
 * [Acrea](https://github.com/ch4racter/Campaign/wiki/Acrea)
 * [Kordian Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom)
 * [Elven Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty)
-* [The War](https://github.com/ch4racter/Campaign/wiki/The-War)
+* [The War](https://github.com/ch4racter/Campaign/wiki/The-One-Sided-War)
 
 ### Factions
 This is heavily work in progress, but I'll update this with basic factions of the [Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom). Eventually, as you learn more about the [Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty) there'll be more to find here! For now it's really just the Peacekeepers as an important bigger faction.
