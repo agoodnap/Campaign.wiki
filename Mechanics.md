@@ -2,7 +2,7 @@
 
 
 ### Flanking
-Basically, the way to think about flanking is this: If you draw a line between the two allied characters, and the line crosses an enemy's portrait, that enemy is considered flanked, and the character that is considered **'behind'** (-> the opposite side from where the enemy is facing) him has **advantage on attack rolls** made against the enemy. In the example below we would have the orc facing the right character, meaning the left character has advantage on attacks against the orc, if they are positioned correctly.
+Basically, the way to think about flanking is this: If you draw a line between the two allied characters, and the line crosses an enemy's portrait, that enemy is considered flanked, and the character that is considered **'behind'** (meaning the opposite side from where the enemy is facing) him has **advantage on attack rolls** made against the enemy. In the example below we would have the orc facing the right character, meaning the left character has advantage on attacks against the orc, if they are positioned correctly.
 
 ![Flanking](https://i.imgur.com/Gr5RpNm.png)
 
