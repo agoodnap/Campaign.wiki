@@ -32,3 +32,12 @@ The goddess of death. She rules over the Shadowfell and guides souls into the af
 The Platinum Dragon is the dragon-god of good and justice. The metallic dragons are under his command and fight for him against the evil dragon-goddess Tiamat and her chromatic dragons. It is said that the Lawmaker has clashed with Bahamut in order to bring him under his rule, but Bahamut proved too powerful to subdue, and their battle ended in a draw.
 
 **Symbol:** The head of a dragon
+
+### The Stormlord
+**Allignment:** Chaotic Neutral
+
+The Stormlord is a giant who ascended to godhood through glorious battles, he is worshipped heavily by the [northmen](https://github.com/ch4racter/Campaign/wiki/North). It is said that he stood alone for centuries and defended the north against threats of all kind, using weapons made purely of lightning and thunder. His followers do not pray in churches for his blessing, but believe in the glory of honorable battles. Their battlecries echo throughout the fray as they face death, time and time again, to honor their lord.
+
+**Symbol:** Two crossing lightning-rods
+
+**Symbol:** The head of a dragon
