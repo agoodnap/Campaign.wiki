@@ -18,6 +18,7 @@ Artists and Crafters/Inventors often pray to the artisan to give them inspiratio
 **Allignment:** Neutral Good
 
 The goddess of the fertility and nature. Heavily worshipped by the elves. It is said that she bestowed all life upon the world. Her followers pray to her for health, harvest and healthy offspring. Her teachings preach the importance of nature and one’s connection to it.
+
 **Symbol:** A budding flower stemming out of a fruit
 ### The Raven Queen
 **Allignment:** Lawful Neutral
