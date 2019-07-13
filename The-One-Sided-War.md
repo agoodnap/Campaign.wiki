@@ -7,7 +7,7 @@ Thus, the Elven Dynasty persevered for years. The Kordian Siege was never succes
 
 A silent strike, unseen by anyone, but it's impact would be powerful enough to end the war. A single elven warrior, an assassin was sent. How the elves managed to infiltrate the Kingdom lest the kings castle is a secret tightly kept and will probably never see the light of day.
 
-And with a single vial of potent poison, the war-mongering king was no more, and with him, **8 years of war came to an end**. King Sebian died in agony, after a particularly delicious meal.
+And with a single vial of potent poison, the war-mongering king was no more, and with him, **4 years of war came to an end**. King Sebian died in agony, after a particularly delicious meal.
 
 ### The aftermath
 After Sebian's death, his son inherited the throne. The new King Tarron wanted nothing more than to restore the good relations to the Dynasty after the shameful defeat the Kordians suffered. Under his rule the war quickly came to an end, with the Kordian troups retreating from the frontlines and reestablishing their existing borders.
