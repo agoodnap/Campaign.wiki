@@ -1,5 +1,5 @@
 # The Elven Dynasty
-Lead by the elven Queen Gwynnestri Naerona, the elven dynasty has defended their territory on the northern side of Acrea against the [Kordian Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom)’s attacks for years before the peace treaty was established.
+Lead by the elven **Queen Gwynnestri Naerona** for the past ~300 years, the elven dynasty has defended their territory on the northern side of Acrea against the [Kordian Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom)’s attacks for years before the peace treaty was established.
 
 Their realm spans from the eastern mountain range called “Outridge” all the way to the coast of the Silver Waves, where their main port city “Emys Serin” lies. Northwards the elven land is cut off by the “Northtops”, a group of mountains that belong to the dwarven city “Forgehome”. Past the Northtops lies the [North](https://github.com/ch4racter/Campaign/wiki/The-North), a collection of cities and towns populated by hardy, rough people that tamed the frozen wilderness.
 ## Politics
