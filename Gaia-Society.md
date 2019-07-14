@@ -1,0 +1,2 @@
+# Gaia Society
+The Gaia Society is a widespread society of monks that devoted themselves to the study of the four elements. They live together in groups at various temples throughout the continent of Acrea. While some of their temples reside within the borders of the [Kordian Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom) or the [Elven Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty), they generally do not interfere with political affairs.
