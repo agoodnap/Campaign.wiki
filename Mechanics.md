@@ -19,10 +19,12 @@ As an action, you can
 * Interact with an object: You interact with an object that requires an action to be interacted with. (Magic items often have this requirement)
 ***
 **Bonus Action**
+
 Some things that you can do or spells that you can cast can be performed as a **Bonus Action**, meaning you may perform those bonus actions in addition to your action during your turn.
 
 ***
 **Special cases**
+
 Some actions allow you to spend an **attack** to perform them, instead of an action. In lower levels this doesn't make a difference, since you can only attack once, but some classes can attack multiple times during their turn in higher levels, meaning you can spend one of your attacks to perform these special actions, and still use your other attack(s). An example of such special cases is **grappling**.
 
 ### Flanking
