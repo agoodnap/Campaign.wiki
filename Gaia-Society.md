@@ -1,2 +1,8 @@
 # Gaia Society
-The Gaia Society is a widespread society of monks that devoted themselves to the study of the four elements. They live together in groups at various temples throughout the continent of Acrea. While some of their temples reside within the borders of the [Kordian Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom) or the [Elven Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty), they generally do not interfere with political affairs.
+
+**NOTE**: If you are **not** a monk, your character would probably not really know anything about the Gaia Society other than their name, so consider not reading this article! If you do, at least act like you don't, not like I can stop you, I'm just some text, not a cop.
+
+The Gaia Society is a widespread society of monks that devoted themselves to the study of the four elements. They live together in groups at various temples throughout the continent of Acrea. Lost souls and people without future are generally welcomed within their groups. While some of their temples reside within the borders of the [Kordian Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom) or the [Elven Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty), they generally do not interfere with political affairs. They generally have good relations with their respective governments and will lend their aid in matters that concern.
+
+### Gaian Monks
+The Monks that pledge themselves to the Gaia Society strive to become one with the material plane and deepen their connection to the elements. After studying the basic techniques for their martial arts and meditation, young gaian monks may choose to start their pilgrimage (also called **Ekhula**) to further their knowledge in other temples and complete certain rituals. After completing one's Ekhula, they are recognized by all other gaian monks as elders who have successfully connected to the material plane.
