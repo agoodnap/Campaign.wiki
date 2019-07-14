@@ -3,7 +3,7 @@ Welcome to the Campaign wiki!
 Here I'll try to keep you updated on information about the world, lore, etc.
 Who knows if I'll keep this going, but I'll try to for now.
 
-[The Player Characters](https://github.com/ch4racter/Campaign/wiki/PCs)
+[The Player Characters](https://github.com/ch4racter/Campaign/wiki/PCs) <-- thats you guys!
 ### Most Important History Stuff
 You should know about the two kingdoms and what happened in the war, since (for the beginning at least) you'll be travelling around in areas impacted by the war.
 * [Acrea](https://github.com/ch4racter/Campaign/wiki/Acrea)
