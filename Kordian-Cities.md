@@ -17,7 +17,7 @@ The city is split into **three main districts**:
 
 If one knows the right people, many magical trinkets and potions can be procured in Arca, the price depending on the power and complexity of the purchase.
 
-Arca is home to a [Peacekeeper base](https://github.com/ch4racter/Campaign/wiki/Peacekeepers) that is led by general [Julius, the Unbroken](https://github.com/ch4racter/Campaign/wiki/Important-Figures#Julius), a well respected local hero.
+Arca is home to a [Peacekeeper base](https://github.com/ch4racter/Campaign/wiki/The-Peacekeepers) that is led by general [Julius, the Unbroken](https://github.com/ch4racter/Campaign/wiki/Important-Figures#Julius), a well respected local hero.
 
 ![City of Arca](https://i.imgur.com/WW1lKvd.jpg)
 ## Laenshire <a name="Laenshire"></a>
