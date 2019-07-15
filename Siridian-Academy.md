@@ -1,1 +1,1 @@
-# Siridian Academy of Magical Excelence, for those gifted and willing to give
+# Siridian Academy of Magical Excelence, for the gifted and willing to give
