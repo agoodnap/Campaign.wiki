@@ -9,6 +9,7 @@
 
 ## Arca <a name="Arca"></a>
 The city of Arca lies on the shores of lake Siridia, one of the larger lakes in the Kordian Kingdom. The magical college is situated here, consisting of many different schools of magic that accept 
+![City of Arca](https://i.imgur.com/WW1lKvd.jpg)
 ## Laenshire <a name="Laenshire"></a>
 
 ## Karrash <a name="Karrash"></a>
