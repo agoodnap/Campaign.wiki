@@ -8,7 +8,7 @@
 ## Coran <a name="Coran"></a>
 
 ## Arca <a name="Arca"></a>
-The city of Arca lies on the shores of lake Siridia, one of the larger lakes in the Kordian Kingdom. The city is protected by a thick wall to prevent the various magical secrets held here from being aquired by ill-minded people. The magical college is situated here, built ontop of a small island within the lakeand attempt to teach those who are gifted with ability, how to use their skills to their fullest potential. The island inhabits campusses for many schools of magic and while there exists a known rivalry between them they seem to work together well.
+The city of Arca lies on the shores of lake Siridia, one of the larger lakes in the Kordian Kingdom. It is governed by [Duke Theobald Iglesias](https://github.com/ch4racter/Campaign/wiki/Important-Figures#Theobald-Iglesias). The city is protected by a thick wall to prevent the various magical secrets held here from being aquired by ill-minded people. The magical college is situated here, built ontop of a small island within the lakeand attempt to teach those who are gifted with ability, how to use their skills to their fullest potential. The island inhabits campusses for many schools of magic and while there exists a known rivalry between them they seem to work together well.
 
 The city is split into **three main districts**:
 * The upper district, where the government and local duke, as well as the more well-off citizens live
