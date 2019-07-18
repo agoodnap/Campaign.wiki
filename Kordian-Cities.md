@@ -12,7 +12,7 @@ The city of Arca lies on the shores of lake Siridia, one of the larger lakes in 
 
 The city is split into **three main districts**:
 * The upper district, where the government and local duke, as well as the more well-off citizens live
-* The lower district, home to the harbour, the many different markets as well as most craftsmen and their shops reside
+* The lower district, home to the small fishing harbour of lake Siridia, the many different markets as well as most craftsmen and their shops reside
 * The magical college, consisting of the different schools of magic that form the [Siridian Academy](https://github.com/ch4racter/Campaign/wiki/Siridian-Academy)
 
 If one knows the right people, many magical trinkets and potions can be procured in Arca, the price depending on the power and complexity of the purchase.
