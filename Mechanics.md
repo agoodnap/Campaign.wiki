@@ -21,8 +21,11 @@ As an action, you can
 **Bonus Action**
 
 Some things that you can do or spells that you can cast can be performed as a **Bonus Action**, meaning you may perform those bonus actions in addition to your action during your turn.
-
 ***
+Here a nice little infochart for everything you can do:
+
+![Actions in Battle](https://i.redd.it/e07ip3hu7lb31.jpg)
+
 **Special cases**
 
 Some actions allow you to spend an **attack** to perform them, instead of an action. In lower levels this doesn't make a difference, since you can only attack once, but some classes can attack multiple times during their turn in higher levels, meaning you can spend one of your attacks to perform these special actions, and still use your other attack(s). An example of such special cases is **grappling**.
