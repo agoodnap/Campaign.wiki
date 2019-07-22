@@ -13,7 +13,7 @@ You should know about the two kingdoms and what happened in the war, since (for 
 
 ### Factions
 This is heavily work in progress, but I'll update this with basic factions/groups of the [Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom). Eventually, as you learn more about the [Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty) there'll be more to find here! For now it's really just the Peacekeepers as an important bigger faction.
-* [The Peacekeepers](https://github.com/ch4racter/Campaign/wiki/Peacekeepers)
+* [The Peacekeepers](https://github.com/ch4racter/Campaign/wiki/The-Peacekeepers)
 * [Gaia Society](https://github.com/ch4racter/Campaign/wiki/Gaia-Society)
 * [The Free Cities](https://github.com/ch4racter/Campaign/wiki/Free-Cities)
 
