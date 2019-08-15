@@ -57,4 +57,4 @@ The Stormlord is a giant who ascended to godhood through glorious battles, he is
 
 **Name:** Dalryun
 
-Not much is known about the fateshifter, except for their name. No official worship of them can be found anywhere.
+Not much is known about the fateshifter, except for their name. No official worship of them can be found anywhere. However the name pops up from time to time in historic texts about the gods and the early time after creation.
