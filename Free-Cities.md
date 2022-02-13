@@ -12,6 +12,8 @@ Port Sheles, similar to its sister city Reven, is governed by the city council c
 
 __Districts__
 
-The city is split into two major areas. One is the well-kept upper city in the north, where rich traders, well off citizens as well as the council members have their houses and manors, and where the higher-end artisans sell their expensive wares. It also contains a guarded harbor that is used to move more valuable cargo (as well as passengers) by those that have the financial means. The other consists of the larger, less pompous lower city, where most of the day to day trading with materials, tools, weapons, fish, meat and produce is done, as well as the harbors where most ships, cargo or other, are docked.
+The city is split into two major areas. One is the well-kept upper city in the north, where rich traders, well off citizens as well as the council members have their houses and manors, and where the higher-end artisans sell their expensive wares. It also contains a guarded harbor that is used to move more valuable cargo (as well as passengers) by those that have the financial means.
+
+The other area consists of the larger, less pompous lower city, where most of the day to day trading with materials, tools, weapons, fish, meat and produce is done, as well as the homes of the general population. The harbors where most ships, cargo or other, are docked make up most of the eastern part of this area.
 
 ### Reven
