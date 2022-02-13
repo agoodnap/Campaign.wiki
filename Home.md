@@ -4,16 +4,16 @@ I'll try to keep this updated on information about the world, lore, etc.
 Who knows if I'll keep this going, but I'll try to for now.
 
 ### Most Important History Stuff
-* [Acrea](https://github.com/ch4racter/Campaign/wiki/Acrea)
+* [Acrea](Acrea)
 * [Kordian Kingdom](Kordian-Kingdom)
-* [Elven Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty)
-* [The War](https://github.com/ch4racter/Campaign/wiki/The-One-Sided-War)
+* [Elven Dynasty](Elven-Dynasty)
+* [The War](The-One-Sided-War)
 
 ### Factions
-This is heavily work in progress, but I'll update this with basic factions/groups of the [Kingdom](https://github.com/ch4racter/Campaign/wiki/Kordian-Kingdom). Eventually, as you learn more about the [Dynasty](https://github.com/ch4racter/Campaign/wiki/Elven-Dynasty) there'll be more to find here! For now it's really just the Peacekeepers as an important bigger faction.
-* [The Peacekeepers](https://github.com/ch4racter/Campaign/wiki/The-Peacekeepers)
-* [Gaia Society](https://github.com/ch4racter/Campaign/wiki/Gaia-Society)
-* [The Free Cities](https://github.com/ch4racter/Campaign/wiki/Free-Cities)
+This is heavily work in progress, but I'll update this with basic factions/groups of the [Kingdom](Kordian-Kingdom). Eventually, as you learn more about the [Dynasty](Elven-Dynasty) there'll be more to find here! For now it's really just the Peacekeepers as an important bigger faction.
+* [The Peacekeepers](The-Peacekeepers)
+* [Gaia Society](Gaia-Society)
+* [The Free Cities](Free-Cities)
 
 ### Mechanics
-I'll try and keep a list of all more complicated mechanics for us to reference. They can be found under the [mechanics page](https://github.com/ch4racter/Campaign/wiki/Mechanics) in the sidebar.
+I'll try and keep a list of all more complicated mechanics for us to reference. They can be found under the [mechanics page](Mechanics) in the sidebar.
