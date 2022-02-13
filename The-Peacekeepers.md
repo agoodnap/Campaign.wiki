@@ -6,7 +6,7 @@ The Peacekeepers are generally well known and hold a high standing in the eye of
 ### Hierarchy
 Generally, peace keepers do not have direct superiors. But as one completes contracts and becomes stronger they will gain respect and may be directly requested by citizens with difficult contracts.
 
-Every base has a general, usually a high-ranking peace keeper that decided to take on a more governing role and various officials taking care of paper work, logistics, and so on. One might become a general by earning another general's respect through completion of contracts and being recommended, or studying under a general and taking over when he decides to retire.
+Every base has a general, usually a high-ranking peace keeper that decided to take on a more governing role and various officials taking care of paper work, logistics, and so on. One might become a general by earning another general's respect through completion of contracts and being recommended, or studying under a general and taking over when they decide to retire.
 
 The main Peacekeeper base in [Coran](https://github.com/ch4racter/Campaign/wiki/Kordian-Cities#Coran) is governed by a council of generals, overseen by the [Peacemaster](#Peacemaster), the highest ranking position of the Peacekeepers.
 
