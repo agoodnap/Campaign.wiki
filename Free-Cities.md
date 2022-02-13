@@ -17,3 +17,4 @@ The city is split into two major areas. One is the well-kept upper city in the n
 The other area consists of the larger, less pompous lower city, where most of the day to day trading with materials, tools, weapons, fish, meat and produce is done, as well as the homes of the general population. The harbors where most ships, cargo or other, are docked make up most of the eastern part of this area.
 
 ### Reven
+todo - pulling this shit out of my ass takes time, dont rush me!
