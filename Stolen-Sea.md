@@ -1,2 +1,2 @@
 # Stolen Sea
-Work in Progress
+South of the free city-states extends the stolen sea, an only roughly-charted territory rife with pirates, uninhabited islands and myths about terrifying creatures of the deep! While the area close to the continent is mostly travelled by traders, pirate ships are well known to attack unguarded ships that carry valuable cargo. Many goods have been lost at sea this way, only to eventually make their way back to Port Sheles or Reven to be sold in their respective black markets.
