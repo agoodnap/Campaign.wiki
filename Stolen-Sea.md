@@ -1,7 +1,7 @@
 # Stolen Sea
 South of the free city-states extends the stolen sea, an only roughly-charted territory rife with pirates, uninhabited islands and myths about terrifying creatures of the deep! While the area close to the continent is mostly travelled by traders, pirate ships are well known to attack unguarded ships that carry valuable cargo. Many goods have been lost at sea this way, only to eventually make their way back to Port Sheles or Reven to be sold in their respective black markets.
 
-## The Sea
+## The Waters
 The waters of the stolen sea are dark and difficult to navigate. Small islets, sand banks and coral reefs have led many a ship stranded and in the hands of the more knowledgeable pirates that roam these waters. Many of the islands, with the exception of the southmost island 'Haven' are uncharted and unexplored, sweetly beckoning many adventuring parties of whom many never returned. The waters itself are home to many creatures, encounters with them have given birth to countless myths and stories about gigantic beasts that devour ships and sailors that dare stray too far from the common routes.
 
 ## Port Rascell
